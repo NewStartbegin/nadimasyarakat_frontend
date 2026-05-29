@@ -1,0 +1,19 @@
+<svg width="720" height="720" viewBox="0 0 720 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="720" fill="#0872BD"/>
+  <path d="M0 0H348C415 92 438 195 416 309C393 429 418 523 506 592C562 636 632 665 720 680V720H0V0Z" fill="url(#panel)"/>
+  <path d="M468 0C420 102 419 211 467 327C509 427 505 517 455 598C424 648 378 688 318 720H720V0H468Z" fill="#F8FCFF"/>
+  <circle cx="22" cy="658" r="154" fill="#1469B1"/>
+  <circle cx="282" cy="470" r="88" fill="#2994DD"/>
+  <circle cx="346" cy="530" r="76" fill="#0F72BC"/>
+  <circle cx="652" cy="682" r="108" fill="#0872BD"/>
+  <circle cx="118" cy="102" r="126" fill="#0C63AB" opacity="0.45"/>
+  <path d="M92 512C148 477 208 470 272 492C331 512 389 511 447 486" stroke="#66C2FF" stroke-width="16" stroke-linecap="round" opacity="0.55"/>
+  <path d="M78 552C137 520 203 520 275 552C334 578 393 576 452 548" stroke="#BFE8FF" stroke-width="10" stroke-linecap="round" opacity="0.72"/>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="474" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1189D2"/>
+      <stop offset="0.55" stop-color="#086FB8"/>
+      <stop offset="1" stop-color="#065391"/>
+    </linearGradient>
+  </defs>
+</svg>
